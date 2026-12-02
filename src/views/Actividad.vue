@@ -89,10 +89,10 @@ export default {
       ],
     },
     cuestionario: {
-      tema: 'Nombre del CF',
+      tema: 'Plan de medios',
       titulo: 'Cuestionario',
       introduccion:
-        '<b> Objetivo:</b> Evaluar la comprensión y el uso adecuado de las herramientas básicas en la ventana <em>Board</em> del <em>software</em> EAGLE.',
+        '<b> Objetivo:</b> verificar la comprensión de la medición de audiencias, el plan de medios, las promociones en el punto de venta y el material P.O.P.',
       barajarPreguntas: true,
       titulo_aprobado: '¡BUEN TRABAJO!..',
       titulo_reprobado: 'VUELVA A INTENTARLO..',
@@ -100,404 +100,668 @@ export default {
         {
           id: 1,
           texto:
-            '¿Cuál es la función principal de la herramienta <em>Layer</em> en la ventana <em>Board</em>?',
+            'Una revista digital necesita estimar su audiencia. ¿Qué datos debe combinar?',
           imagen: require('@/assets/actividad/imagen1.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
+              texto: 'Costos de impresión y distribución.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto:
-                'Seleccionar y editar capas que identifican márgenes, pistas y componentes.',
+              texto: 'Visitas al sitio y número de suscriptores.',
               esCorrecta: true,
             },
             {
               id: 'c',
-              texto: 'Ajustar automáticamente las pistas de cada componente.',
+              texto: 'Precios de anuncios y descuentos.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Modificar el tamaño de los componentes.',
+              texto: 'Cantidad de anunciantes y campañas.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
         },
         {
           id: 2,
           texto:
-            '¿Qué herramienta permite agregar texto en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen1.png'),
+            'Un portal registra visitas generadas automáticamente. ¿Qué puede alterar sus estadísticas?',
+          imagen: require('@/assets/actividad/imagen2.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
+              texto: 'Los expositores.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: '<em>Auto</em>',
+              texto: 'Los suscriptores.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: '<em>Text</em>',
-              esCorrecta: true,
+              texto: 'Los anunciantes.',
+              esCorrecta: false,
             },
             {
               id: 'd',
-              texto: '<em>Route</em>',
-              esCorrecta: false,
+              texto: 'Los bots.',
+              esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
         },
         {
           id: 3,
-          texto: '¿Para qué sirve la herramienta <em>Show</em> en EAGLE?',
-          imagen: require('@/assets/actividad/imagen1.png'),
+          texto:
+            'Una campaña alcanza al 60 % de su público objetivo. ¿Qué variable expresa este porcentaje?',
+          imagen: require('@/assets/actividad/imagen3.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Para borrar conexiones.',
-              esCorrecta: false,
+              texto: 'Cobertura.',
+              esCorrecta: true,
             },
             {
               id: 'b',
-              texto:
-                'Para cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
+              texto: 'Frecuencia.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Para agregar nuevas capas.',
+              texto: 'Costo por clic.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Para resaltar conexiones de pines.',
-              esCorrecta: true,
+              texto: 'Presupuesto.',
+              esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
         },
         {
           id: 4,
           texto:
-            '¿Qué botón se utiliza para cambiar entre las ventanas <em>Schematic</em> y <em>Board</em>?',
+            '¿Qué variable permite conocer la participación de un medio respecto a la audiencia?',
+          imagen: require('@/assets/actividad/imagen4.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Costo por mil.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Tasa de rebote.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Share de audiencia.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Páginas vistas.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 5,
+          texto:
+            'Una agencia compara medios según la presencia de su público objetivo en sus audiencias. ¿Qué variable utiliza?',
+          imagen: require('@/assets/actividad/imagen5.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Costo por clic.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Coeficiente de afinidad.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Tasa de rebote.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Presupuesto total.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 6,
+          texto:
+            '¿Qué variable contabiliza las exposiciones del público objetivo a un mensaje publicitario?',
+          imagen: require('@/assets/actividad/imagen6.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Suscriptores.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Visitantes únicos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Páginas vistas.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Impactos.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 7,
+          texto:
+            'Una campaña obtiene 200 000 impactos en un mercado objetivo de 100 000 personas. ¿Cuál es su GRP?',
+          imagen: require('@/assets/actividad/imagen7.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: '200.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: '20.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: '50.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: '100.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 8,
+          texto:
+            'Un anuncio cuesta $300 000 y genera 60 000 impactos. ¿Cuál es su costo por mil (CPM)?',
+          imagen: require('@/assets/actividad/imagen8.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: '$500.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: '$3 000.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: '$5 000.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: '$60 000.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 9,
+          texto:
+            'Una empresa quiere conocer cuánto paga por cada clic en su anuncio. ¿Qué indicador debe consultar?',
+          imagen: require('@/assets/actividad/imagen9.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'GRP.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'CPC.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'CPM.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Cobertura.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 10,
+          texto:
+            'Los usuarios ingresan a una página de destino y salen sin interactuar. ¿Qué indicador registra este comportamiento?',
+          imagen: require('@/assets/actividad/imagen10.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Coeficiente de afinidad.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Costo por mil.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Frecuencia.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Tasa de rebote.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 11,
+          texto:
+            '¿Qué indicador contabiliza las consultas de páginas de un sitio web durante un periodo?',
           imagen: require('@/assets/actividad/imagen1.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Text</em>',
-              esCorrecta: false,
+              texto: 'Páginas vistas.',
+              esCorrecta: true,
             },
             {
               id: 'b',
-              texto: '<em>Layer</em>',
+              texto: 'Costo por clic.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: '<em>Board</em>',
-              esCorrecta: true,
-            },
-            {
-              id: 'd',
-              texto: '<em>Route</em>',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 5,
-          texto: '¿Qué permite hacer la herramienta <em>Route</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto:
-                'Enrutar manualmente las pistas que no se ajustaron automáticamente.',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Resaltar las conexiones de los pines.',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'Crear una nueva capa en el diseño.',
+              texto: 'Suscriptores.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto:
-                'Cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
+              texto: 'Cobertura.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 6,
-          texto:
-            '¿Qué función tiene la herramienta <em>Auto</em> en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Borrar componentes.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Ajustar automáticamente las pistas en cada componente.',
-              esCorrecta: true,
-            },
-            {
-              id: 'c',
-              texto: 'Crear nuevas conexiones de pines.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Seleccionar y editar capas.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 7,
-          texto:
-            '¿Cuál es una recomendación al ubicar los componentes en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Colocar los componentes en un solo bloque.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Agrupar los componentes en bloques funcionales.',
-              esCorrecta: true,
-            },
-            {
-              id: 'c',
-              texto: 'Alinear todos los terminales a la derecha.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Colocar los terminales lo más alejados posible.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 8,
-          texto:
-            '¿Cuál de las siguientes capas se utiliza para añadir texto en el diseño?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'bNames',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'bValues',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 9,
-          texto:
-            'La herramienta <em>Text</em> en la ventana <em>Board</em> solo permite cambiar el color de las capas.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 10,
-          texto:
-            'La herramienta <em>Layer</em> permite seleccionar y editar capas para definir márgenes, pistas y componentes.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 11,
-          texto:
-            'El botón "<em>BOARD</em>" en EAGLE solo sirve para borrar componentes en el diseño.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
         },
         {
           id: 12,
           texto:
-            'La herramienta <em>Show</em> permite resaltar conexiones para facilitar la identificación de redes.',
+            'Una agencia establece las fechas y horas de publicación de sus anuncios. ¿Qué elemento desarrolla?',
+          imagen: require('@/assets/actividad/imagen2.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Coeficiente de afinidad.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Medición de impactos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Cronograma de medios.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Análisis de audiencias.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 13,
+          texto:
+            'Una empresa necesita determinar los recursos monetarios destinados a la pauta. ¿Qué elemento debe definir?',
           imagen: require('@/assets/actividad/imagen3.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
+              texto: 'Cobertura.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 13,
-          texto:
-            'La función <em>Auto</em> se utiliza para enrutado automático en la ventana <em>Board</em>.',
-          imagen: require('@/assets/actividad/imagen4.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
+              texto: 'Presupuesto.',
               esCorrecta: true,
             },
             {
-              id: 'b',
-              texto: 'Falso',
+              id: 'c',
+              texto: 'Frecuencia.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Tasa de rebote.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
         },
         {
           id: 14,
           texto:
-            'La herramienta <em>Route</em> en la ventana <em>Board</em> ajusta automáticamente todas las pistas del diseño.',
+            'Un supermercado reorganiza los productos para estimular su compra. ¿Qué técnica aplica?',
           imagen: require('@/assets/actividad/imagen4.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Medición de audiencias.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Publicidad radial.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Correo comercial.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Merchandising.',
               esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
         },
         {
           id: 15,
           texto:
-            'Es recomendable organizar los componentes en bloques funcionales como transformación y filtrado en la ventana <em>Board</em>.',
-          imagen: require('@/assets/actividad/imagen4.png'),
+            'Un fabricante ofrece incentivos a un distribuidor para impulsar la venta de sus productos. ¿Qué promoción realiza?',
+          imagen: require('@/assets/actividad/imagen5.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Promoción del fabricante al distribuidor.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Promoción del distribuidor al consumidor.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Promoción del fabricante al consumidor.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Promoción del consumidor al distribuidor.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 16,
+          texto:
+            'Una persona compara establecimientos antes de decidir dónde comprar. ¿Qué tipo de cliente representa?',
+          imagen: require('@/assets/actividad/imagen6.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Distribuidor.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Fabricante.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Shopper.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Buyer.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 17,
+          texto:
+            'Un cliente ya se encuentra en el establecimiento y compara precios y ofertas. ¿Qué tipo de cliente es?',
+          imagen: require('@/assets/actividad/imagen7.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Shopper.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Buyer.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Fabricante.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Distribuidor.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 18,
+          texto:
+            'Un comercio necesita comunicar el precio promocional mediante un cartel. ¿Qué material P.O.P. corresponde?',
+          imagen: require('@/assets/actividad/imagen8.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Adhesivo de piso.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Expositor.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Hablador.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Póster de precios.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 19,
+          texto:
+            'Una marca desea destacar una oferta mediante una pieza pequeña ubicada en la estantería. ¿Qué material utiliza?',
+          imagen: require('@/assets/actividad/imagen9.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Hablador.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'Adhesivo de piso.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Cuña radial.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Póster de gran formato.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
+        },
+        {
+          id: 20,
+          texto:
+            'Una tienda necesita orientar a los compradores hacia una promoción mediante señalización sobre el suelo. ¿Qué recurso utiliza?',
+          imagen: require('@/assets/actividad/imagen10.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Hablador.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Póster de precios.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Adhesivo de piso.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Expositor.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Demuestra una adecuada comprensión del componente formativo.',
+          mensaje_incorrecto:
+            'Revise los contenidos del componente para fortalecer su comprensión.',
         },
       ],
-      mensaje_final_aprobado: '¡Excelente! Ha superado la actividad.',
+      mensaje_final_aprobado:
+        'Ha alcanzado al menos el 70 % de respuestas correctas. Demuestra comprensión del componente formativo.',
       mensaje_final_reprobado:
-        'Le recomendamos volver a revisar el componente formativo e intentar nuevamente la actividad didáctica.',
+        'Aún no ha alcanzado el 70 % de respuestas correctas. Revise los contenidos del componente y realice nuevamente el cuestionario.',
     },
   }),
 }
