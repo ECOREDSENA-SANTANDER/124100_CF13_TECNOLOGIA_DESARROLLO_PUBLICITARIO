@@ -17,7 +17,7 @@
                 h3.mb-2 Medición de audiencias
               p En el desarrollo de una campaña publicitaria o una estrategia de comunicación, el factor más importante es la audiencia, por ello lo invitamos a descargar la siguiente infografía que servirá para introducir un poco más el tema.
               .text-right
-                a.boton.color-acento-botones.me-3(:href="obtenerLink('/downloads/Anexo1.pdf')" target="_blank" type="application/pdf")
+                a.boton.color-acento-botones.me-3(:href="obtenerLink('/downloads/Anexos/Anexo1.pdf')" target="_blank" type="application/pdf")
                   span Descargar
                   i.fas.fa-file-download
 

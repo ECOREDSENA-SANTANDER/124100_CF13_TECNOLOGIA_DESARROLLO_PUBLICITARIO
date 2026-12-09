@@ -157,7 +157,7 @@
               .titulo-sexto.color-acento-contenido.mb-3
                 h5 Tabla 1. 
                 span Cronograma para redes.
-              table.table.table-striped.m-0(alt=" Se presenta una tabla con 7 columnas y 7 filas, En la primera fila se menciona: Red/plataforma, tipo de campaña, costo, CPC, CPM, Fecha, hora. En la primera columna se mencionan las diferentes redes sociales y en la segunda fila se mencionan diferentes tipos de campaña: grupo de anuncios, retargueting, video promocional, aumento leads, anuncio y texto. las demás casillas se encuentran vacías.")
+              table.table.table-striped.m-0
                 tbody
                   tr.bg8.fw-bold
                     td Red / plataforma
@@ -220,7 +220,7 @@
               .titulo-sexto.color-acento-contenido.mb-3
                 h5 Tabla 2. 
                 span Ejemplo de cronograma para radio.
-              table.table.table-striped.m-0(alt="La tabla tiene 7 columnas y dos filas, en la primera fila se puede leer: emisora, programa, duración, costo, CPM, fecha y hora. En la segunda fila se presenta un ejemplo: W radio, sigue la W, 15”, 3000000, 120000.")
+              table.table.table-striped.m-0
                 tbody
                   tr.bg8.fw-bold
                     td Emisora
@@ -243,7 +243,7 @@
               .titulo-sexto.color-acento-contenido.mb-3
                 h5 Tabla 3. 
                 span Ejemplo de cronograma para revista.
-              table.table.table-striped.m-0(alt="La tabla tiene 7 columnas y dos filas, en la primera fila se puede leer: revista, ubicación, tamaño anuncio, costo, CPM, fecha publicación. En la  segunda fila se presenta un ejemplo: semana, derecha- columnas opinión, media pagina horizontal, 17000000, 100000.")
+              table.table.table-striped.m-0
                 tbody
                   tr.bg8.fw-bold
                     td Revista
